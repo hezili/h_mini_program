@@ -1,0 +1,21 @@
+<!--components/navigation/index.wxml-->
+<view wx:if="{{showCover}}" class="top-cover" style="height: {{statusBarHeight + navBarHeight}}px;"></view>
+<view class="navBox" style="background-color:{{navBgc}};color:{{navColor}}">
+  <!-- 状态栏占位，即电量、时间等状态信息，statusBarHeight为状态栏高度 -->
+  <!-- 此处文字仅做演示用，状态栏只做占位使用，使用时清除文字即可 -->
+  <view class="statusBar" style="height:{{statusBarHeight}}px;"></view>
+  <!-- 导航栏内容，navBarHeight为计算出的导航栏高度  -->
+  <view class="navBar" style="height:{{navBarHeight}}px">
+    <!-- 可处理回退图标、返回文字、扫描功能及其它左侧相关需求 -->
+    <view class="navBarLeft">
+      <!-- 图标或文字显示时，默认回退上一页，也可根据path传递需要跳转的路径 -->
+      <van-icon name="arrow-left" size="20px" color="{{navColor}}" wx:if="{{backIcon}}" bind:tap="back" />
+    </view>
+    <!-- 可处理标题、logo、搜索栏、tab切换等其它中间位置需求 -->
+    <view class="navBarCenter">
+      <view>{{title}}</view>
+    </view>
+    <!-- 右侧占位 -->
+    <view></view>
+  </view>
+</view>

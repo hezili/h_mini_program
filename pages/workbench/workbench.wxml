@@ -1,0 +1,11 @@
+<view class="page-container">
+  <view class="workbench-group" wx:for="{{menuList}}" wx:for-index="gIndex" wx:for-item="group" wx:key="gIndex" wx:if="{{group.children && group.children.length}}">
+    <view class="group-title">{{group.comment}}</view>
+    <view class="func-list">
+      <view class="func-item" catch:tap="handleGopage" data-item="{{item}}" wx:for="{{group.children}}" wx:for-index="index" wx:for-item="item" wx:key="index">
+        <image src="{{item.img}}" mode="aspectFit" class="func-icon" />
+        <view class="func-label">{{item.comment}}</view>
+      </view>
+    </view>
+  </view>
+</view>

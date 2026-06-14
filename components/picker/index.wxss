@@ -1,0 +1,68 @@
+/* 蒙层 */
+.ppMask{
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0,0,0,0.5);
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 998;
+}
+/* 主体 */
+.ppContent{
+  width: 100%;
+  height: 80%;
+  border-top-left-radius: 20rpx;
+  border-top-right-radius: 20rpx;
+  background-color: #fff;
+  position: absolute;
+  bottom: 0;
+}
+/* 顶部标题 */
+.ppTop{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 100rpx;
+  overflow: hidden;
+  font-size: 30rpx;
+  border-bottom: 1rpx solid #ddd;
+}
+.ppPd{
+  padding: 30rpx;
+  box-sizing: border-box;
+}
+.ppCancel{
+  color: #666;
+}
+.ppTitle{
+  font-size: 32rpx;
+  color: #333;
+}
+.ppConfirm{
+  color: #0D7744
+}
+/* 内容 */
+.ppScrollview {
+  height: calc(100% - 120rpx);
+  padding: 0 30rpx;
+  box-sizing: border-box;
+}
+.ppItem{
+  padding: 30rpx;
+  border-top: 1rpx solid #efefef;
+  text-align: center;
+}
+.ppItem:last-child{
+  border-bottom: 1rpx solid #efefef;
+}
+.ppActiveItem{
+  background-color: #E9F3EE;
+  color: #0D7744;
+}
+.ppNodata{
+  color: #999;
+  text-align: center;
+  padding: 60rpx 0;
+  font-size: 32rpx;
+}

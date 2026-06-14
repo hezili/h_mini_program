@@ -1,0 +1,14 @@
+<view class="search-bar">
+  <view class="search-box">
+    <van-icon name="search" />
+    <input
+      class="search-input"
+      value="{{value}}"
+      placeholder="{{placeholder}}"
+      placeholder-class="placeholder-txt"
+      bindinput="onInput"
+      bindconfirm="onSearch"
+      confirm-type="search"
+    />
+  </view>
+</view>

@@ -1,0 +1,12 @@
+<view class="file-box">
+  <van-button wx:if="{{!disabled}}" bind:click="upload" custom-class="btn" type="primary" color="#C6000A" plain size="small">上传</van-button>
+  <view class="file-list">
+    <view wx:for="{{uploadFileList}}" wx:key="fileCode" class="file-item">
+      <view class="file-name">{{item.originalFileName}}</view>
+      <view catch:tap="preview" data-item="{{item}}" class="preview-btn">预览</view>
+      <view wx:if="{{!disabled}}" class="handel-btn">
+        <view catch:tap="delClick" data-index="{{index}}" class="del-btn">删除</view>
+      </view>
+    </view>
+  </view>
+</view>

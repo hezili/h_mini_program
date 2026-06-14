@@ -1,0 +1,96 @@
+/* ===== 页面容器 ===== */
+.login-page {
+  padding-top: 32rpx;
+  box-sizing: border-box;
+  position: relative;
+}
+
+.brand-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 24rpx;
+  margin-top: 100rpx;
+}
+
+.brand-logo {
+  width: 140rpx;
+  height: 140rpx;
+  margin-bottom: 16rpx;
+}
+
+.loginText {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 20rpx;
+  font-size: 32rpx;
+  color: #FBCE85;
+}
+
+.leftline,
+.rightline {
+  width: 94rpx;
+  height: 2rpx;
+  background: linear-gradient(270deg, #FBCE85 0%, #B80103 100%);
+  margin: 0 20rpx;
+}
+
+.rightline {
+  background: linear-gradient(270deg, #B80103 0%, #FBCE85 100%);
+}
+
+/* ===== 白色卡片表单区 ===== */
+.form-card {
+  width: 702rpx;
+  height: 522rpx;
+  /* background: linear-gradient(180deg, #FFFFFF 0%, #FFF3E9 100%); */
+  border-radius: 20rpx;
+  margin: 160rpx auto 0;
+  position: relative;
+}
+
+.form-content {
+  padding: 50rpx 48rpx 40rpx;
+}
+
+.input-item {
+  margin-bottom: 24rpx;
+  height: 88rpx;
+  background-color: #fff;
+  border-radius: 60rpx;
+  padding: 0 36rpx;
+  font-size: 28rpx;
+  color: #333;
+  border: none;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+}
+
+/* 登录按钮 */
+.login-btn {
+  height: 88rpx;
+  background: linear-gradient( 153deg, #F3E8B1 0%, #FBCE85 100%);
+  color: #5B4100;
+  font-size: 32rpx;
+  font-weight: 600;
+  border-radius: 44rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  letter-spacing: 8rpx;
+  box-shadow: 0 6rpx 20rpx rgba(200, 16, 46, 0.35);
+  margin-top: 100rpx;
+}
+
+/* ===== 底部文字 ===== */
+.footText {
+  position: fixed;
+  bottom: calc(30rpx + env(safe-area-inset-bottom));
+  font-size: 24rpx;
+  color: #bbb;
+  text-align: center;
+  width: 100%;
+  left: 0;
+}

@@ -1,0 +1,18 @@
+<!--components/custom/date-picker/index.wxml-->
+<slot bindtap="showPopup"></slot>
+<!-- datetime -->
+<van-popup z-index="{{ 999 }}" show="{{ show }}" position="bottom" bind:close="closePopup"  wx:if="{{type=='datetime'}}">
+  <van-datetime-picker show-toolbar toolbar-class="toolbar" cancel-button-text="取消" type="datetime" value="{{ currentDate }}" formatter="{{ formatter }}" min-date="{{ minDate }}" max-date="{{ maxDate }}" bind:confirm="confirm" bind:cancel="cancel" />
+</van-popup>
+<!-- date -->
+<van-popup z-index="{{ 999 }}" show="{{ show }}" position="bottom" bind:close="closePopup"  wx:elif="{{type=='date'}}">
+  <van-datetime-picker show-toolbar toolbar-class="toolbar" cancel-button-text="取消" type="date" value="{{ currentDate }}" formatter="{{ formatter }}" min-date="{{ minDate }}" max-date="{{ maxDate }}" bind:confirm="confirm" bind:cancel="cancel" />
+</van-popup>
+<!-- year-month -->
+<van-popup z-index="{{ 999 }}" show="{{ show }}" position="bottom" bind:close="closePopup"  wx:elif="{{type=='year-month'}}">
+  <van-datetime-picker show-toolbar toolbar-class="toolbar" cancel-button-text="取消" type="year-month" value="{{ currentDate }}" formatter="{{ formatter }}" min-date="{{ minDate }}" max-date="{{ maxDate }}" bind:confirm="confirm" bind:cancel="cancel" />
+</van-popup>
+<!-- time -->
+<van-popup z-index="{{ 999 }}" show="{{ show }}" position="bottom" bind:close="closePopup"  wx:elif="{{type=='time'}}">
+  <van-datetime-picker show-toolbar toolbar-class="toolbar" cancel-button-text="取消" type="time" value="{{ currentDate }}" formatter="{{ formatter }}" min-hour="{{ minHour }}" max-hour="{{ maxHour }}" min-minute="{{ minMinute }}" max-minute="{{ maxMinute }}" bind:confirm="confirm" bind:cancel="cancel" />
+</van-popup>

@@ -1,0 +1,39 @@
+<view class="time-range-picker" style="{{themeStyle}}">
+  <view class="time-range-content">
+    <!-- 开始日期 -->
+    <view class="date-item" bindtap="openStartCalendar">
+      <view class="date-value">
+        <text class="{{currentStartDate ? 'has-value' : ''}}">{{currentStartDate || '开始日期'}}</text>
+        <van-icon name="close" size="30rpx" color="#999" class="arrow-icon" wx:if="{{currentStartDate}}"
+          catchtap="clearStartDate" />
+        <van-icon name="arrow-down" size="30rpx" color="#999" class="arrow-icon" wx:else />
+      </view>
+    </view>
+
+    <!-- 分隔符 -->
+    <text class="separator">{{separator}}</text>
+
+    <!-- 结束日期 -->
+    <view class="date-item" bindtap="openEndCalendar">
+      <view class="date-value">
+        <text class="{{currentEndDate ? 'has-value' : ''}}">{{currentEndDate || '结束日期'}}</text>
+        <van-icon name="close" size="30rpx" color="#999" class="arrow-icon" wx:if="{{currentEndDate}}"
+          catchtap="clearEndDate" />
+        <van-icon name="arrow-down" size="30rpx" color="#999" class="arrow-icon" wx:else />
+      </view>
+    </view>
+
+    <!-- 重置按钮 -->
+    <view class="reset-btn" bindtap="onReset" wx:if="{{showReset}}">
+      <text>{{resetText}}</text>
+    </view>
+  </view>
+
+  <!-- 开始日期选择器 -->
+  <van-calendar show="{{ showStartPicker }}" type="single" color="var(--themeColor)" min-date="{{ minDateValue }}"
+    max-date="{{ maxDateValue }}" bind:close="onClose" bind:confirm="onStartDateConfirm" />
+
+  <!-- 结束日期选择器 -->
+  <van-calendar show="{{ showEndPicker }}" type="single" color="var(--themeColor)" min-date="{{ minDateValue }}"
+    max-date="{{ maxDateValue }}" bind:close="onClose" bind:confirm="onEndDateConfirm" />
+</view>

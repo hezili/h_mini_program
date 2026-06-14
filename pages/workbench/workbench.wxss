@@ -1,0 +1,44 @@
+.page-container {
+  padding-top: 32rpx;
+  box-sizing: border-box;
+}
+
+.workbench-group {
+  background: linear-gradient(180deg, #FFFFFF 0%, #FFF3E9 100%);
+  margin: 0 24rpx 24rpx;
+  border-radius: 16rpx;
+  padding: 28rpx;
+}
+
+.group-title {
+  font-size: 30rpx;
+  font-weight: 600;
+  color: #333333;
+  padding: 0 16rpx 20rpx;
+}
+
+.func-list {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.func-item {
+  width: 25%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 36rpx;
+  box-sizing: border-box;
+}
+
+.func-icon {
+  width: 80rpx;
+  height: 80rpx;
+  margin-bottom: 12rpx;
+}
+
+.func-label {
+  font-size: 26rpx;
+  color: #333333;
+  text-align: center;
+}

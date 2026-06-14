@@ -1,0 +1,22 @@
+<!-- <van-tabs z-index="{{9}}" active="{{ active }}" swipe-threshold="{{thresholdNum}}" custom-class="custom" tab-class="tab" tab-active-class="tab_active" color="#fff" line-width="40" bind:change="onChange">
+	<van-tab wx:for="{{tabs}}" wx:key="index" title="{{item}}"></van-tab>
+</van-tabs> -->
+
+<view class="custom-tabs custom-class" style="{{themeStyle}}">
+  <scroll-view class="scroll-view" scroll-x>
+	  <view class="scroll">
+      <view class="custom-tabs-container">
+	    	<view wx:for="{{tabs}}" wx:key="index" data-idx="{{index}}" class="tab-item {{active==index&&'tab-active'}} tab-class {{active==index&&'tab-active-class'}}" bindtap="onChange">
+	    		<view class="tab-item-text">
+	    			<text>{{ key?item[key]:item }}</text>
+	    			<view class="tab-item-reddot" wx:if="{{item.hasRedDot}}"></view>
+	    			<view class="tab-item-num" wx:elif="{{item.num&&item.num>=1}}" style="right: -{{numWidth+2}}px;">{{item.num}}</view>
+	    		</view>
+	    	</view>
+	    </view>
+	    <!-- <view style="left: {{offsetLeft}}px; width: {{elementWidth}}px" class="custom-tabs-line">
+	    	<view class="real-line tab-line-class"></view>
+	    </view> -->
+    </view>
+  </scroll-view>
+</view>

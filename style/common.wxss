@@ -1,0 +1,423 @@
+/* 颜色 */
+.color-333 {
+  color: #333 !important;
+}
+
+.color-666 {
+  color: #666 !important;
+}
+
+.color-999 {
+  color: #999 !important;
+}
+
+.color-blue {
+  color: var(--color-blue) !important;
+}
+
+.color-red {
+  color: var(--color-red) !important;
+}
+
+.color-green {
+  color: var(--color-green) !important;
+}
+
+.color-yellow {
+  color: var(--color-yellow) !important;
+}
+
+/* 字体 */
+.fz-20 {
+  font-size: 20rpx;
+}
+
+.fz-22 {
+  font-size: 22rpx;
+}
+
+.fz-24 {
+  font-size: 24rpx;
+}
+
+.fz-26 {
+  font-size: 26rpx;
+}
+
+.fz-28 {
+  font-size: 28rpx;
+}
+
+.fz-30 {
+  font-size: 30rpx;
+}
+
+.fz-32 {
+  font-size: 32rpx;
+}
+
+.fz-34 {
+  font-size: 34rpx;
+}
+
+.fz-36 {
+  font-size: 36rpx;
+}
+
+.fz-38 {
+  font-size: 38rpx;
+}
+
+.fz-40 {
+  font-size: 40rpx;
+}
+
+.fz-42 {
+  font-size: 42rpx;
+}
+
+.fz-44 {
+  font-size: 44rpx;
+}
+
+.fz-46 {
+  font-size: 46rpx;
+}
+
+/* 间距 */
+.p10 {
+  padding: 10rpx !important;
+}
+
+.pt10,
+.py10 {
+  padding-top: 10rpx !important;
+}
+
+.pb10,
+.py10 {
+  padding-bottom: 10rpx !important;
+}
+
+.pl10,
+.px10 {
+  padding-left: 10rpx !important;
+}
+
+.pr10,
+.px10 {
+  padding-right: 10rpx !important;
+}
+
+.m10 {
+  margin: 10rpx !important;
+}
+
+.mt10,
+.my10 {
+  margin-top: 10rpx !important;
+}
+
+.mb10,
+.my10 {
+  margin-bottom: 10rpx !important;
+}
+
+.ml10,
+.mx10 {
+  margin-left: 10rpx !important;
+}
+
+.mr10,
+.mx10 {
+  margin-right: 10rpx !important;
+}
+
+.p16 {
+  padding: 16rpx !important;
+}
+
+.pt16,
+.py16 {
+  padding-top: 16rpx !important;
+}
+
+.pb16,
+.py16 {
+  padding-bottom: 16rpx !important;
+}
+
+.pl16,
+.px16 {
+  padding-left: 16rpx !important;
+}
+
+.pr16,
+.px16 {
+  padding-right: 16rpx !important;
+}
+
+.m16 {
+  margin: 16rpx !important;
+}
+
+.mt16,
+.my16 {
+  margin-top: 16rpx !important;
+}
+
+.mb16,
+.my16 {
+  margin-bottom: 16rpx !important;
+}
+
+.ml16,
+.mx16 {
+  margin-left: 16rpx !important;
+}
+
+.mr16,
+.mx16 {
+  margin-right: 16rpx !important;
+}
+
+.p20 {
+  padding: 20rpx !important;
+}
+
+.pt20,
+.py20 {
+  padding-top: 20rpx !important;
+}
+
+.pb20,
+.py20 {
+  padding-bottom: 20rpx !important;
+}
+
+.pl20,
+.px20 {
+  padding-left: 20rpx !important;
+}
+
+.pr20,
+.px20 {
+  padding-right: 20rpx !important;
+}
+
+.m20 {
+  margin: 20rpx !important;
+}
+
+.mt20,
+.my20 {
+  margin-top: 20rpx !important;
+}
+
+.mb20,
+.my20 {
+  margin-bottom: 20rpx !important;
+}
+
+.ml20,
+.mx20 {
+  margin-left: 20rpx !important;
+}
+
+.mr20,
+.mx20 {
+  margin-right: 20rpx !important;
+}
+
+.p28 {
+  padding: 28rpx !important;
+}
+
+.pt28,
+.py28 {
+  padding-top: 28rpx !important;
+}
+
+.pb28,
+.py28 {
+  padding-bottom: 28rpx !important;
+}
+
+.pl28,
+.px28 {
+  padding-left: 28rpx !important;
+}
+
+.pr28,
+.px28 {
+  padding-right: 28rpx !important;
+}
+
+.m28 {
+  margin: 28rpx !important;
+}
+
+.mt28,
+.my28 {
+  margin-top: 28rpx !important;
+}
+
+.mb28,
+.my28 {
+  margin-bottom: 28rpx !important;
+}
+
+.ml28,
+.mx28 {
+  margin-left: 28rpx !important;
+}
+
+.mr28,
+.mx28 {
+  margin-right: 28rpx !important;
+}
+
+.p30 {
+  padding: 30rpx !important;
+}
+
+.pt30,
+.py30 {
+  padding-top: 30rpx !important;
+}
+
+.pb30,
+.py30 {
+  padding-bottom: 30rpx !important;
+}
+
+.pl30,
+.px30 {
+  padding-left: 30rpx !important;
+}
+
+.pr30,
+.px30 {
+  padding-right: 30rpx !important;
+}
+
+.m30 {
+  margin: 30rpx !important;
+}
+
+.mt30,
+.my30 {
+  margin-top: 30rpx !important;
+}
+
+.mb30,
+.my30 {
+  margin-bottom: 30rpx !important;
+}
+
+.ml30,
+.mx30 {
+  margin-left: 30rpx !important;
+}
+
+.mr30,
+.mx30 {
+  margin-right: 30rpx !important;
+}
+
+.p32 {
+  padding: 32rpx !important;
+}
+
+.pt32,
+.py32 {
+  padding-top: 32rpx !important;
+}
+
+.pb32,
+.py32 {
+  padding-bottom: 32rpx !important;
+}
+
+.pl32,
+.px32 {
+  padding-left: 32rpx !important;
+}
+
+.pr32,
+.px32 {
+  padding-right: 32rpx !important;
+}
+
+.m32 {
+  margin: 32rpx !important;
+}
+
+.mt32,
+.my32 {
+  margin-top: 32rpx !important;
+}
+
+.mb32,
+.my32 {
+  margin-bottom: 32rpx !important;
+}
+
+.ml32,
+.mx32 {
+  margin-left: 32rpx !important;
+}
+
+.mr32,
+.mx32 {
+  margin-right: 32rpx !important;
+}
+
+/* flex布局 */
+.flex {
+  display: flex;
+}
+
+.flex-1 {
+  flex: 1;
+}
+
+.flex-box {
+  display: flex;
+  align-items: center;
+}
+
+.flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.flex-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* 超出省略 */
+.ellipsis-1,
+.ellipsis-2,
+.ellipsis-3 {
+  display: -webkit-box;
+  display: box;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  word-wrap: break-word;
+  word-break: break-all;
+  white-space: normal !important;
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical;
+}
+
+.ellipsis-2 {
+  -webkit-line-clamp: 2;
+}
+
+.ellipsis-3 {
+  -webkit-line-clamp: 3;
+}

@@ -1,0 +1,86 @@
+<!-- 默认的图标，不要就关了 -->
+<view wx:if="{{showDefaultIcon}}" bind:tap="openFilter" class="filter-dialog-dicon">
+  <image src="./sx-icon.png"></image>
+</view>
+
+<view class="filter-dialog-bg" catchtouchmove="catch" wx:if="{{show}}" bindtap="hideFilter">
+  <view class="filter-dialog" catchtap="catch">
+    <view class="filter-dialog-title" style="padding-top: 0px;">{{title}}</view>
+    <scroll-view scroll-y class="filter-dialog-body" style="height: calc(100vh - 86rpx - 156rpx - 0px);">
+      <view wx:for="{{ruleList}}" wx:key="index">
+        <view class="filter-dialog-itembox">
+          <view class="filter-dialog-itemlabel">
+            <van-icon wx:if="{{item.iconName}}" name="{{item.iconName}}" class="filter-dialog-icon" />
+            <view>{{item.label}}</view>
+          </view>
+          <!-- 输入框 -->
+          <view wx:if="{{item.type === 'input'}}" class="filter-dialog-itemvalue border">
+            <input value="{{item.value}}" bindchange="inputChange" data-index="{{index}}" class="flex1 inputBox" type="text" placeholder="{{item.placeholder || '请输入'}}" />
+
+            <view wx:if="{{item.value}}" class="delBox" bind:tap="clearField" data-index="{{index}}">
+              <image class="delIcon" src="./delIcon.png" mode="" />
+            </view>
+          </view>
+          <!-- picker单选 -->
+          <view wx:if="{{item.type === 'select'}}" class="border filter-dialog-itemvalue">
+            <picker class="flex1" mode="selector" range="{{item.dictOptions || dictObj[item.dictCode]}}" range-key="dictValue" bindchange="pickerChange" data-index="{{index}}">
+              <input value="{{item.valueText}}" class="flex1 inputBox" type="text" placeholder="{{item.placeholder || '请选择'}}" disabled />
+            </picker>
+            <view wx:if="{{item.value}}" bind:tap="clearField" data-index="{{index}}" class="delBox">
+              <image class="delIcon" src="./delIcon.png" mode="" />
+            </view>
+            <image wx:else class="arrowDown" src="./arrow_down.png" mode="" />
+          </view>
+          <!-- picker日期单选 -->
+          <view wx:if="{{item.type === 'date'}}" class="border filter-dialog-itemvalue">
+            <picker class="flex1" mode="date" bindchange="inputChange" data-index="{{index}}">
+              <input value="{{item.value}}" class="flex1 inputBox" type="text" placeholder="{{item.placeholder || '请选择'}}" disabled />
+            </picker>
+            <view wx:if="{{item.value}}" bind:tap="clearField" data-index="{{index}}" class="delBox">
+              <image class="delIcon" src="./delIcon.png" mode="" />
+            </view>
+            <image wx:else class="arrowDown" src="./arrow_down.png" mode="" />
+          </view>
+          <!-- picker日期范围 -->
+          <view wx:if="{{item.type === 'dateRange'}}" class="filter-dialog-itemvalue">
+            <view class="flex border">
+              <picker class="flex1" mode="date" bindchange="inputChange" data-index="{{index}}" end="{{item.value2}}">
+                <input value="{{item.value}}" class="flex1 inputBox inputBoxTwo" type="text" placeholder="{{item.placeholder || '开始时间'}}" disabled />
+              </picker>
+              <view wx:if="{{item.value}}" bind:tap="clearField" data-index="{{index}}" class="delBox">
+                <image class="delIcon" src="./delIcon.png" mode="" />
+              </view>
+              <image wx:else class="arrowDown" src="./arrow_down.png" mode="" />
+            </view>
+            <view style="margin: 0 10rpx;">至</view>
+            <view class="flex border">
+              <picker class="flex1" mode="date" bindchange="inputChange" data-index="{{index}}" data-key="value2" start="{{item.value}}">
+                <input value="{{item.value2}}" class="flex1 inputBox inputBoxTwo" type="text" placeholder="{{item.placeholder2 || '结束时间'}}" disabled />
+              </picker>
+              <view wx:if="{{item.value2}}" bind:tap="clearField" data-key="value2" data-index="{{index}}" class="delBox">
+                <image class="delIcon" src="./delIcon.png" mode="" />
+              </view>
+              <image wx:else class="arrowDown" src="./arrow_down.png" mode="" />
+            </view>
+          </view>
+          <!-- picker行政区划 -->
+          <view wx:if="{{item.type === 'area'}}" class="border filter-dialog-itemvalue">
+            <areaPicker bind:change="areaChange" data-index="{{index}}" class="flex1" level="4">
+              <input value="{{item.valueText}}" class="flex1 inputBox" type="text" placeholder="{{item.placeholder || '请选择'}}" disabled />
+            </areaPicker>
+            <view wx:if="{{item.value}}" bind:tap="clearField" data-index="{{index}}" class="delBox">
+              <image class="delIcon" src="./delIcon.png" mode="" />
+            </view>
+            <image wx:else class="arrowDown" src="./arrow_down.png" mode="" />
+          </view>
+        </view>
+      </view>
+    </scroll-view>
+    <view class="filter-dialog-bottom">
+      <view class="filter-dialog-btn">
+        <view class="filter-dialog-reset-btn" bindtap="reset">重 置</view>
+        <view class="filter-dialog-sure-btn" bindtap="confirm">确 定</view>
+      </view>
+    </view>
+  </view>
+</view>

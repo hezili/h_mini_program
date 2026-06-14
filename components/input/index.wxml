@@ -1,0 +1,8 @@
+<view class="customInput">
+  <input class="customInputBox" value="{{value}}" type="{{type}}" placeholder="{{placeholder}}" bind:input="inputHandle" bind:change="changeHandle" style="padding-right: {{clearable?'120rpx':'0'}}" password="{{showEye ? false : password}}" />
+  <icon catch:tap="clearall" wx:if="{{clearable && value}}" color="#999" class="customInputClose" type="cancel" size="40rpx"></icon>
+  <block wx:if="{{password}}">
+    <van-icon catch:tap="changeEye" wx:if="{{showEye}}" name="eye-o" class="customInputClose passwordIcon {{clearable && value ? 'customIconRt' : ''}}" />
+    <van-icon catch:tap="changeEye" wx:else name="closed-eye" class="customInputClose passwordIcon {{clearable && value ? 'customIconRt' : ''}}" />
+  </block>
+</view>

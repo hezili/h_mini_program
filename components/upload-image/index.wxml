@@ -1,0 +1,12 @@
+<!--components/custom/upload-image/index.wxml-->
+<!-- <van-uploader multiple capture="{{capture}}" preview-image="{{preview}}" max-count="{{maxCount}}" file-list="{{ fileList }}" bind:after-read="afterRead" bind:delete="deleteImg" /> -->
+
+<view class="upload-container">
+  <view class="upload-item upload-img" bindtap="upload" wx:if="{{maxCount>fileList.length && !disabled}}">
+    <van-icon class="icon-camera" name="photograph" />
+  </view>
+  <view class="upload-item" wx:for="{{fileData}}" wx:key="index">
+    <image class="item-img" src="{{item.waterUrl ? item.waterUrl : downloadUrl + item.fileCode + '.id'}}" lazy-load webp catchtap="perview" data-item="{{item}}"></image>
+    <van-icon wx:if="{{!disabled}}" class="icon-delete" name="clear" catchtap="deleteImg" data-index="{{index}}" />
+  </view>
+</view>

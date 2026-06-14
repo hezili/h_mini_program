@@ -1,0 +1,31 @@
+<view class="login-page">
+  <!-- Logo & 品牌信息 -->
+  <view class="brand-section">
+    <image class="brand-logo" src="/images/login_logo.png" mode="aspectFit" />
+  </view>
+  <view class="loginText">
+    <view class="leftline"></view>
+    <view>测试小程序</view>
+    <view class="rightline"></view>
+  </view>
+  <!-- 白色卡片表单区域 -->
+  <view class="form-card">
+    <!-- 表单内容 -->
+    <view class="form-content">
+      <view class="input-item">
+        <custom-input class="flex-1" value="{{ account }}" placeholder="请输入账号"
+          bind:input="getValue" data-key="account" />
+      </view>
+      <view class="input-item mt32">
+        <custom-input class="flex-1" value="{{ password }}" password="{{true}}" placeholder="请输入密码"
+          bind:input="getValue" data-key="password" />
+      </view>
+
+      <view class="login-btn" catchtap="login">登录</view>
+    </view>
+  </view>
+
+  <!-- 底部文字 -->
+  <view class="footText">本小程序仅供特定人员登录</view>
+</view>
+<van-toast id="van-toast" />

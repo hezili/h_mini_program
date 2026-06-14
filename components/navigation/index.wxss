@@ -1,0 +1,29 @@
+/* components/navigation/index.wxss */
+.navBox {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 999999;
+}
+.navBar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  
+}
+
+.navBar .navBarLeft {
+  display: flex;
+  align-items: center;
+  margin-left: 40rpx;
+}
+
+
+.navBar .navBarCenter {
+  margin-right: 40rpx;
+  display: flex;
+  align-items: center;
+}
+
+

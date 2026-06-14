@@ -1,0 +1,37 @@
+.upload-container{
+  display: flex;
+  flex-wrap: wrap;
+}
+.upload-item{
+  /* width: 142rpx;
+  height: 142rpx; */
+  width: 80px;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 16rpx;
+  margin: 0 20rpx 20rpx 0;
+  position: relative;
+}
+.upload-img{
+  background: #F8F8F8;
+}
+.icon-camera{
+  font-size: 60rpx;
+  color: #999;
+}
+.item-img{
+  width: 80px;
+  height: 80px;
+  border-radius: 16rpx;
+}
+.icon-delete{
+  font-size: 36rpx;
+  color: #999;
+  padding: 10rpx;
+  position: absolute;
+  top: -23rpx;
+  right: -23rpx;
+  z-index: 1;
+}

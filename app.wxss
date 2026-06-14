@@ -1,0 +1,52 @@
+@import "./style/common.wxss";
+
+page {
+  --theme-color: #cb0709;
+  --background-color: #f5f5f5;
+  --color-blue: #488dea;
+  --color-red: #ff4c6f;
+  --color-green: #2db755;
+  --color-yellow: #d8ae64;
+  /* background: var(--background-color); */
+  background: rgb(157, 45, 45);
+  font-size: 28rpx;
+}
+
+/* 页面底部按钮 */
+.footBox {
+  height: 118rpx;
+  background-color: transparent;
+  display: flex;
+  align-items: center;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  padding-bottom: calc(env(safe-area-inset-bottom));
+}
+
+.footFix {
+  height: 118rpx;
+  padding-bottom: calc(env(safe-area-inset-bottom));
+}
+
+.footBtn,
+.footBtnPlain {
+  flex: 1;
+  margin: 0 20rpx;
+  text-align: center;
+  line-height: 82rpx;
+  background: var(--theme-color);
+  border-radius: 44rpx;
+  font-size: 26rpx;
+  color: #fff;
+  z-index: 1000;
+}
+
+.footBtnPlain {
+  background: transparent;
+  border: 1px solid #333;
+  color: #333;
+  z-index: 1000;
+}

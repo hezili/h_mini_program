@@ -1,0 +1,4 @@
+/* components/custom/date-picker/index.wxss */
+.toolbar view:last-child{
+  color: #0579FE !important;
+}

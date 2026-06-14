@@ -1,0 +1,5 @@
+<view>
+  <picker mode="multiSelector" value="{{indexValues}}" range="{{range}}" range-key="{{rangeNameKey}}" disabled="{{disabled}}" bindcancel="bindcancel" bindchange="bindchange" bindcolumnchange="bindcolumnchange">
+    <slot></slot>
+  </picker>
+</view>

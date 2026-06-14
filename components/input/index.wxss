@@ -1,0 +1,23 @@
+.customInput {
+  position: relative;
+}
+
+.customInputBox {
+  box-sizing: border-box;
+}
+
+.customInputClose {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  right: 0;
+}
+
+.customIconRt {
+  right: 60rpx;
+}
+
+.passwordIcon {
+  font-size: 44rpx;
+  color: #999;
+}

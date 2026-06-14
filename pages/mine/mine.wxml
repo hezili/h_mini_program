@@ -1,0 +1,24 @@
+<view class="page-container">
+  <!-- 用户信息区 -->
+  <view class="user-info-wrap">
+    <view class="avatar-box">
+      <image src="/images/default_person.png" mode="aspectFill" class="avatar-img" />
+    </view>
+    <view class="user-detail">
+      <view class="user-name">{{userInfo.fullName || ''}}</view>
+      <view class="user-code-tag">{{userInfo.terminalName || ''}}({{userInfo.terminalCode || ''}})</view>
+    </view>
+  </view>
+  <!-- 功能卡片 -->
+  <view class="func-list">
+    <view class="func-item" catch:tap="handleGopage" data-item="{{cItem}}" wx:for="{{menuList}}"
+      wx:for-index="cIndex" wx:for-item="cItem" wx:key="cIndex">
+      <image src="{{cItem.img}}" mode="aspectFit" class="func-icon" />
+      <view class="func-label">{{cItem.comment}}</view>
+    </view>
+  </view>
+  <!-- 退出登录 -->
+  <view class="footBox" bind:tap="loginOut">
+    <view class="footBtn">退出登录</view>
+  </view>
+</view>

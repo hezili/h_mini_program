@@ -1,0 +1,14 @@
+module.exports = {
+  // 获取枚举值
+  getLabel: function (code, arr, key = 'dictCode', label = "dictValue", unit = '') {
+    var item = {};
+    if (!code) return ''
+    if (!arr) return code
+    for (var i = 0; i < arr.length; i++) {
+      if (arr[i][key] === code) {
+        item = arr[i]
+      }
+    }
+    return item[label] || (code + unit)
+  },
+}

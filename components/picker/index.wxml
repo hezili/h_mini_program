@@ -1,0 +1,17 @@
+<view class="ppMask" wx:if="{{visible}}" catch:touchmove="preventHandle">
+  <view class="ppContent" style="height: {{height}};">
+    <!-- 顶部标题 -->
+    <view class="ppTop">
+      <view class="ppPd ppCancel" bind:tap="cancelHandle">取消</view>
+      <view class="ppPd ppTitle">{{title}}</view>
+      <view class="ppPd ppConfirm" bind:tap="confirmHandle">确定</view>
+    </view>
+    <!-- 内容 -->
+    <scroll-view scroll-y="{{true}}" class="ppScrollview" bindscrolltolower="bindscrolltolower">
+      <view class="ppItem {{ item.checked ? 'ppActiveItem' : '' }}" data-index="{{index}}" bind:tap="selectHandle" wx:for="{{list}}" wx:key="index">
+        <view>{{rangeKeyLabel ? item[rangeKeyLabel] : item.value}}</view>
+      </view>
+      <view class="ppNodata" wx:if="{{!(list && list.length)}}">暂无数据</view>
+    </scroll-view>
+  </view>
+</view>
